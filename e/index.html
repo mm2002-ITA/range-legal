@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Un evento su RANGE</title>
+  <meta name="description" content="Apri il link per vedere l'evento nell'app RANGE." />
+  <!-- Anteprima di WhatsApp e simili: uguale per tutti gli eventi (la pagina non conosce l'evento). -->
+  <meta property="og:title" content="Un evento su RANGE" />
+  <meta property="og:description" content="Apri il link per vederlo nell'app." />
+  <meta property="og:image" content="https://mm2002-ita.github.io/range-legal/e/range-icon.png" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="../style.css" />
+  <style>
+    .actions { display: flex; flex-direction: column; gap: 14px; margin-top: 28px; max-width: 360px; }
+    .btn {
+      display: block; text-align: center; padding: 15px 18px; border-radius: 999px;
+      font-weight: 700; font-size: 17px; text-decoration: none;
+    }
+    .btn:hover { text-decoration: none; }
+    .primary { background: var(--accent); color: #0f1115; }
+    .secondary { border: 1px solid var(--border); color: var(--text); background: var(--card); }
+    .note { color: var(--muted); font-size: 15px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="brand">
+      <span class="logo"></span>
+      <h1>RANGE</h1>
+    </header>
+
+    <h1 class="title">Ti hanno condiviso un evento</h1>
+    <p class="note">Su RANGE i post restano nei luoghi in cui sono stati pubblicati. Apri l'evento nell'app per vedere dove si tiene e chi partecipa.</p>
+
+    <div class="actions">
+      <a class="btn primary" id="open" href="range://">Apri in RANGE</a>
+      <a class="btn secondary" href="https://apps.apple.com/app/id6780682857">Scarica RANGE dall'App Store</a>
+    </div>
+    <p class="note" id="missing" hidden>Questo link non contiene un evento valido.</p>
+  </div>
+  <script>
+    // L'id dell'evento arriva nel link (?id=...): il bottone apre direttamente quell'evento nell'app.
+    var id = new URLSearchParams(location.search).get('id') || '';
+    if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) {
+      document.getElementById('open').href = 'range://event/' + id.toLowerCase();
+    } else {
+      document.getElementById('missing').hidden = false;
+    }
+  </script>
+</body>
+</html>
