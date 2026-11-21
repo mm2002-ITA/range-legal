@@ -43,7 +43,8 @@
     // L'id dell'evento arriva nel link (?id=...): il bottone apre direttamente quell'evento nell'app.
     var id = new URLSearchParams(location.search).get('id') || '';
     if (/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)) {
-      document.getElementById('open').href = 'range://event/' + id.toLowerCase();
+      // range://?event=<id>: la 1.3.0 apre l'evento, le versioni precedenti aprono la mappa (niente errore).
+      document.getElementById('open').href = 'range://?event=' + id.toLowerCase();
     } else {
       document.getElementById('missing').hidden = false;
     }
