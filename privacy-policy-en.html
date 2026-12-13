@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RANGE — Privacy Policy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="brand">
+      <span class="logo"></span>
+      <h1>RANGE</h1>
+    </header>
+
+    <a class="back" href="index.html">← All documents</a> · <a class="back" href="privacy-policy.html">Italiano</a>
+
+    <h1 class="title">RANGE Privacy Policy</h1>
+    <p class="updated">Last updated: December 12, 2026</p>
+
+    <p>RANGE is a place-based social network: every post is anchored to the coordinates of the spot where it was created, and you see it only if you are physically nearby. This policy explains which personal data we process, why, and what rights you have. It is written in plain language, but it is legally binding. This is a translation of the Italian version, which prevails in case of discrepancies.</p>
+
+    <h2>1. Who the data controller is</h2>
+    <p>The data controller is:</p>
+    <ul>
+      <li>Maurizio Mantovani</li>
+      <li>Email for privacy matters: <strong>mm2312002@gmail.com</strong></li>
+    </ul>
+    <p>For any request about your data, you can write to us at the email address above.</p>
+
+    <h2>2. What data we collect</h2>
+    <p>We collect only the data needed to make the app work.</p>
+    <p><strong>Account data</strong></p>
+    <ul>
+      <li>Email (to sign in and manage the account).</li>
+      <li>Password (stored in encrypted form by Supabase Auth; we never see it in clear text).</li>
+      <li>Username and, if you set them, display name and profile picture.</li>
+    </ul>
+    <p><strong>Data for age verification</strong></p>
+    <ul>
+      <li>Date of birth, which we ask for at sign-up to check that you are an adult. It is stored separately from the public profile and is visible <strong>only to you</strong>.</li>
+    </ul>
+    <p><strong>Content you publish</strong></p>
+    <ul>
+      <li>Photos and videos of posts and events, with their audio, and any caption.</li>
+      <li>The GPS position of the spot where you create a post (see section 4).</li>
+      <li>Comments, likes, chat messages.</li>
+      <li>Social relationships: friend requests, friendships, blocked users, reports sent.</li>
+      <li><strong>Teleport</strong>: when you use it we record which of your posts you chose, its coordinates and the time. They serve only to know whether you have already used it today and are deleted after 2 days.</li>
+    </ul>
+    <p><strong>Technical data</strong></p>
+    <ul>
+      <li>IP address and the minimum technical data needed to run and protect the service, processed by our infrastructure (Supabase).</li>
+      <li><strong>Failed sign-in attempts</strong>: when a sign-in fails we record the username used, the IP address and the time. They serve only to stop automated attempts to guess passwords. Successful sign-ins leave <strong>no</strong> trace, and this data is deleted automatically within one day.</li>
+      <li>The device's <strong>time zone</strong> (for example "Europe/Rome"), which we send to the server to work out your local midnight: the wider radius after a post and the teleport last until midnight. It is not stored.</li>
+      <li>Your <strong>notification preferences</strong>: the app language (Italian or English), so that notifications reach you in that language, and whether you want the Friday reminder.</li>
+      <li>On your device we keep a session token to keep you signed in.</li>
+      <li>We do <strong>not</strong> use advertising SDKs, tracking identifiers or profiling tools.</li>
+    </ul>
+
+    <h2>3. Why we process data and on what legal basis</h2>
+    <ul>
+      <li><strong>To provide the service</strong> (creating the account, publishing and showing you posts, chats, friendships): legal basis = performance of the contract (art. 6.1.b GDPR).</li>
+      <li><strong>To use your location</strong> and show you nearby content: legal basis = your <strong>consent</strong> (art. 6.1.a GDPR), which we ask for explicitly and which you can withdraw at any time from your phone's settings.</li>
+      <li><strong>To protect accounts</strong> from automated attempts to guess passwords, keeping failed sign-in attempts for one day: legal basis = <strong>legitimate interest</strong> (art. 6.1.f GDPR) in defending you and other users from unauthorized access.</li>
+      <li><strong>For security and moderation</strong> (preventing abuse, handling reports and blocks, moderating content): legal basis = legitimate interest (art. 6.1.f GDPR) in keeping the community safe.</li>
+      <li><strong>For age verification</strong>: legal basis = the need to limit the service to adults and the legitimate interest in doing so.</li>
+    </ul>
+
+    <h2>4. Your location: how we use it (and how we DON'T)</h2>
+    <p>Location is the heart of RANGE, and we treat it with the utmost respect:</p>
+    <ul>
+      <li>We read it <strong>only when you open the app</strong> (in the foreground), to work out which posts are within your radius. We do <strong>not</strong> track your movements and we <strong>never</strong> read your location in the background.</li>
+      <li>When you create a post, the coordinates are linked <strong>to the post</strong> (to the place), not to you as a person.</li>
+      <li><strong>We never show your location to other users.</strong> RANGE shows POSTS anchored to PLACES, not PEOPLE. No other user can know where you are, or where you have been.</li>
+      <li>Your "current" location is not saved: we use it in the moment to work out what you can see, and then we do not keep it as history.</li>
+      <li>The <strong>teleport</strong> lets you look, for one hour, at the place of one of <strong>your</strong> posts: we record only that post and the time (section 2), never the position you are in. No other user knows you used it.</li>
+      <li>The <strong>Places</strong> (benches, fountains, monuments…) come from <strong>OpenStreetMap</strong> (© OpenStreetMap contributors, ODbL license). To show them, our server downloads the data for the area — a box of about 1 km — without any data that identifies you.</li>
+    </ul>
+
+    <h2>5. Who we share data with</h2>
+    <ul>
+      <li><strong>Supabase</strong> is our backend provider (database, authentication, image storage) and acts as data processor on our behalf. The data is hosted on its infrastructure, in the <strong>European Union (Ireland)</strong> region.</li>
+      <li><strong>OpenAI</strong> (United States) automatically checks content before other users see it: it receives photos, captions, event names and descriptions, some frames of videos and the text transcribed from their audio.</li>
+      <li><strong>Groq</strong> (United States) transcribes the audio of videos into text, so that it can be checked: it receives the video file. Our account is set up so that the data sent is not retained (Zero Data Retention).</li>
+      <li><strong>Expo</strong> and <strong>Apple</strong> deliver push notifications: they receive the text of the notification and the code that identifies your device.</li>
+      <li>The content you publish is visible to other users according to the app's rules (public or friends-only posts, based on the visibility you choose and on proximity).</li>
+      <li><strong>We do not sell your data</strong> and we do not hand it to advertisers. There is no advertising and no profiling.</li>
+      <li>We may disclose data to the competent authority only if required by law.</li>
+    </ul>
+
+    <h2>6. How long we keep data</h2>
+    <ul>
+      <li>Account data and content remain as long as you keep the account active. By their nature, RANGE posts stay anchored to their place over time.</li>
+      <li>When you delete your account, we delete your data (see section 10).</li>
+      <li>A post or event blocked by the check is not visible to others: only you see it, with the reason for the block, until you delete it or delete your account. A rejected video is deleted.</li>
+      <li>Some security-related data (e.g. reports sent or received) may be kept for the time needed to prevent abuse.</li>
+      <li><strong>Failed sign-in attempts</strong> (username, IP, time) are deleted automatically <strong>within one day</strong>.</li>
+      <li><strong>Teleport</strong> data (chosen post, coordinates, time) is deleted after <strong>2 days</strong>.</li>
+    </ul>
+
+    <h2>7. Transfers outside the European Union</h2>
+    <p>The data is hosted in the European Union (Ireland). Some providers, however, are in the <strong>United States</strong>: <strong>OpenAI</strong> and <strong>Groq</strong> for content checks, <strong>Expo</strong> and <strong>Apple</strong> for notifications (section 5). These transfers take place with the safeguards provided for by the GDPR, such as standard contractual clauses.</p>
+
+    <h2>8. Moderation and security</h2>
+    <ul>
+      <li>Content (photos, videos with their audio, captions, event names and descriptions) is analysed automatically <strong>on the server side</strong>, also with third-party artificial intelligence services (section 5), to detect prohibited material before other users see it. If content is blocked we tell you why, and you can fix it or delete it. This analysis serves to filter content, not to make decisions with legal effects on people.</li>
+      <li>You can <strong>report</strong> posts and comments and <strong>block</strong> other users; we act on reports to remove content that breaks the rules.</li>
+      <li>To protect accounts, we limit the number of failed sign-in attempts within a few minutes. For this purpose we keep, for one day, the username and IP of <strong>failed</strong> attempts only (see sections 2, 3 and 6).</li>
+    </ul>
+
+    <h2>9. Adults only</h2>
+    <p>RANGE is for people who are <strong>at least 18 years old</strong>. At sign-up we check age through the date of birth. We do not knowingly process data of minors; if we become aware of a minor's account, we remove it.</p>
+
+    <h2>10. Deleting your account ("right to be forgotten")</h2>
+    <p>You can delete your account at any time from the app (Profile → Delete account). Deletion is permanent and results in the <strong>cascading</strong> removal of your data: profile, posts, photos, videos, comments, likes, friendships, messages.</p>
+
+    <h2>11. Your rights</h2>
+    <p>Under the GDPR you have the right to:</p>
+    <ul>
+      <li><strong>access</strong> your data and obtain a copy;</li>
+      <li><strong>rectify</strong> inaccurate data;</li>
+      <li><strong>erase</strong> your data ("right to be forgotten");</li>
+      <li><strong>restrict</strong> or <strong>object to</strong> certain processing;</li>
+      <li>receive your data in a portable format;</li>
+      <li><strong>withdraw consent</strong> at any time (e.g. by turning off location in your phone's settings), without affecting processing already carried out.</li>
+    </ul>
+    <p>To exercise these rights write to us at <strong>mm2312002@gmail.com</strong>. You also have the right to lodge a <strong>complaint with the Italian Data Protection Authority</strong> (Garante per la protezione dei dati personali, <a href="https://www.garanteprivacy.it">www.garanteprivacy.it</a>) or with the authority of the EU country where you live.</p>
+
+    <h2>12. Data security</h2>
+    <p>We adopt appropriate technical and organizational measures to protect data (e.g. encrypted passwords, data access governed by security policies at database level). No system, however, is 100% secure.</p>
+
+    <h2>13. Changes to this policy</h2>
+    <p>We may update this policy over time. In case of significant changes we will let you know through the app. The date at the top shows the last update.</p>
+
+    <footer>
+      RANGE — Maurizio Mantovani · <a href="mailto:mm2312002@gmail.com">mm2312002@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
